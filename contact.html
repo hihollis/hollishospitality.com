@@ -26,6 +26,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<script src="/consent.js" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -1150,7 +1151,7 @@ footer.site .legal a:hover{color:var(--paper);text-decoration:underline}
   <div class="wrap">
     <div class="brand"><svg viewBox="0 0 1000 1000" style="" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="1000.0" height="1000.0" rx="220.0" fill="#F3F4F0"/><svg x="250.6" y="214.5" width="498.9" height="590.9" viewBox="72 -680.3 574.3 680.3" preserveAspectRatio="xMidYMid meet" ><path d="M72 0V-689H209V-349L208 -366Q231 -407 273.0 -432.5Q315 -458 376 -458Q438 -458 479.5 -421.5Q521 -385 522 -327V0H382V-275Q381 -304 366.5 -321.5Q352 -339 318 -339Q286 -339 262.0 -318.0Q238 -297 225.0 -261.0Q212 -225 212 -178V0Z" fill="#0A2B28"/><circle cx="566.1" cy="-588.1" r="80.2" fill="#0A2B28"/></svg></svg><p><b>Hollis</b><br>hollishospitality.com</p></div>
     <nav aria-label="Footer"><a href="/">Home</a><a href="/#work">What it does</a><a href="/#why">Why Hollis</a><a href="/#faq">FAQ</a><a href="/contact">Contact</a></nav>
-    <p class="fine">Screens and figures shown are illustrative demo data.<span class="legal"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/accessibility">Accessibility</a></span></p>
+    <p class="fine">Screens and figures shown are illustrative demo data.<span class="legal"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a></span></p>
   </div>
 </footer>
 
@@ -1382,6 +1383,7 @@ footer.site .legal a:hover{color:var(--paper);text-decoration:underline}
     .then(function(r){ return r.json(); })
     .then(function(d){
       if(!d || !d.ok) throw new Error('not sent');
+      if(window.hollisTrack) window.hollisTrack('generate_lead', {form_id:'contact'});
       form.reset(); status.className = 'status ok';
       status.textContent = 'Thanks. Your note is with the Hollis team.';
     })

@@ -16,7 +16,7 @@ hotel brands, management companies and owner groups. Hotels only for now.
 
 ### What is Hollis?
 
-Hollis is the AI department for hotels: a team of AI agents that connects every system a hotel runs, learns how the property works, and does the work that falls between those systems. It was built by hoteliers inside an operating hotel group and is measured on the revenue and hours it returns, not on logins.
+Hollis is the AI department for hotels: a team of AI agents that connects every system a hotel runs, learns how the property works, and does the work that falls between those systems. It was built by hoteliers and is measured on the revenue and hours it returns, not on logins.
 
 ### Who is Hollis for?
 
